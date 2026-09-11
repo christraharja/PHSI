@@ -1,0 +1,6 @@
+{
+  "name": "PHSI Foundation - Rumah Cahaya",
+  "description": "Official landing page for PHSI Foundation (Pahlawan Harapan Sejahtera Indonesiaemas), Rumah Cahaya (Noor House Project), and the Indonesian Unrecognised Hero nomination program.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

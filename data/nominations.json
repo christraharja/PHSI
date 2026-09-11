@@ -1,0 +1,62 @@
+[
+  {
+    "id": "nom-1788137948100-jx7s1toqa",
+    "submitterName": "Test User",
+    "submitterEmail": "test@phsifoundation.org",
+    "submitterPhone": "08123456789",
+    "submitterCity": "Jakarta",
+    "heroName": "Pak Sutrisno",
+    "heroCategory": "Guru Honorer & Perintis Literasi 3T",
+    "heroCity": "Solo",
+    "heroStory": "Mengabdi selama puluhan tahun untuk anak-anak pedalaman dan mendirikan ruang baca.",
+    "supportingLinks": "",
+    "createdAt": "2026-08-31T00:59:08.100Z",
+    "status": "submitted",
+    "referenceCode": "PHSI-2026-0004"
+  },
+  {
+    "id": "nom-001",
+    "submitterName": "Rudi Hartono",
+    "submitterEmail": "rudi.hartono@example.com",
+    "submitterPhone": "+62 812-3456-7890",
+    "submitterCity": "Yogyakarta",
+    "heroName": "Pak Guru Suwandi (72 Th)",
+    "heroCategory": "Guru Honorer & Perintis Literasi 3T",
+    "heroCity": "Gunungkidul, D.I. Yogyakarta",
+    "heroStory": "Telah mengabdi selama 43 tahun mengajar anak-anak di pelosok perbukitan tanpa gaji tetap, menempuh jalan setapak 12 km setiap hari dengan sepeda tua.",
+    "supportingLinks": "https://example.com/kisah-pak-suwandi",
+    "createdAt": "2026-08-28T00:33:28.087Z",
+    "status": "verified",
+    "referenceCode": "PHSI-2026-0801"
+  },
+  {
+    "id": "nom-002",
+    "submitterName": "Siti Rahmawati",
+    "submitterEmail": "siti.rahma@example.com",
+    "submitterPhone": "+62 856-7890-1234",
+    "submitterCity": "Bandung",
+    "heroName": "Ibu Maryati (68 Th)",
+    "heroCategory": "Keluarga Pejuang & Relawan Kemanusiaan",
+    "heroCity": "Cianjur, Jawa Barat",
+    "heroStory": "Janda veteran pejuang kemerdekaan yang mendedikasikan hidupnya mendirikan dapur umum dan posko pertolongan bencana secara mandiri di rumah kayunya yang kini lapuk.",
+    "supportingLinks": "",
+    "createdAt": "2026-08-29T00:33:28.087Z",
+    "status": "verified",
+    "referenceCode": "PHSI-2026-0802"
+  },
+  {
+    "id": "nom-003",
+    "submitterName": "Hendro Wibowo",
+    "submitterEmail": "hendro.w@example.com",
+    "submitterPhone": "+62 821-4567-8901",
+    "submitterCity": "Surabaya",
+    "heroName": "Mbah Suroso (75 Th)",
+    "heroCategory": "Pekerja Lingkungan & Penjaga Mata Air",
+    "heroCity": "Mojokerto, Jawa Timur",
+    "heroStory": "Menanam lebih dari 15.000 pohon secara mandiri selama 35 tahun demi menyelamatkan sumber mata air desa dari kekeringan ekstrem.",
+    "supportingLinks": "",
+    "createdAt": "2026-08-30T00:33:28.087Z",
+    "status": "under_review",
+    "referenceCode": "PHSI-2026-0803"
+  }
+]
